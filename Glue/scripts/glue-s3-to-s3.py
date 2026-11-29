@@ -85,4 +85,4 @@ glue_context.write_dynamic_frame.from_options(
 
 #Log end time
 dt_end = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-print("Start time:", dt_end)
+print("End time:", dt_end)
