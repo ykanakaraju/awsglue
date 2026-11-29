@@ -21,7 +21,7 @@
 
  1. Delete the 'parquet' folder in your S3 bucket 'cts-flights'
 
- 2. Create a Trigger  (trigger schedules a Glue job to run on-demand or as per a schedule)
+ 2. Create a Trigger  (trigger starts a Glue job to run on-demand or as per a schedule)
 
 	2.1 Open Glue console and Click on the 'Triggers' menu option under 'Data integration and ETL' section
 

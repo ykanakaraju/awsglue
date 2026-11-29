@@ -1,21 +1,21 @@
 
   ===============================================================================
     Lab 6 - Load the data into Redshift table from an S3 bucket using AWS Glue.
-   ==============================================================================
+  ==============================================================================
    
 	* Create an S3 Bucket and load the data to be transferred
 		(here we are using CSV files with header - users.csv, users2.csv, users3.csv)
 	* Create a Redshift cluster and create a table.
 	* Create a Glue classfier to read from CSV
 	* Create a Glue crawler to crawl S3 bucket and Run it.
-	* Create a Connection for Redshift
+	* Create a JDBC Connection for Redshift
 	* Create a Redshift Crawler and Run it.
 	* Create a Glue Job and Run it
 	* Verify the Results in Redshift Query Editor.
 	
 	
  1. Create an S3 bucket and load the data files into it.	
- -> Bucket: iquiz.demo1
+    -> Bucket folder: iquiz.glue/users
    (here we are using CSV files with header - users.csv, users2.csv, users3.csv)
 
  2. Create a Redshift cluster and create a table.	
@@ -25,11 +25,11 @@
 			AmazonS3FullAccess
 			AWSGlueConsoleFullAccess 
 			
-	2.2 Create a new Redshift cluster and wait until it comes 'Available' status
+	2.2 Create a new Redshift cluster and wait until it comes to 'Available' status
 		-> Cluster configuration
-		Cluster identifier: demo-cluster-1
+		Cluster identifier: demo-cluster
 		Choose the size of the cluster? I will choose
-		Node type: dc2.large (choose the lowest configuration)
+		Node type: rg.large (choose the lowest configuration)
 		Number of nodes: 1
 		-> Database configurations
 		Admin user name: demoadmin
@@ -55,11 +55,11 @@
 		-> Classifier type and properties : CSV
 		-> 'Create'
 		
- 4. Add a Glue databases to be used with the crawlers.	
+ 4. Add a Glue database to be used with the crawlers.	
 	4.1 Click on 'Databases' menu option
 	4.2 Click on 'Add database' button 
 	4.3 Provide a name and click on 'Create'
-		-> Name: s3-db, redshift-db
+		-> Name: s3-redshift-db
 		
  5. Create a Crawler to crawl the S3 bucket created in step 1.
 	5.1 Click on 'Crawlers' menu option and click on 'Create Crawler' button
@@ -76,7 +76,7 @@
 		-> Add an S3 data source
 		-> Next
 	5.4 Configure security settings : Create an IAM role
-		IAM Role: AWSGlueServiceRole-CSVRedshift
+		IAM Role: AWSGlueServiceRole-S3
 		-> Next
 
 	5.5 Set output and scheduling
@@ -93,14 +93,38 @@
 		==> Wait until the 'state' turns to 'Ready'	
 		
  7. Create a connection to connect to Redshift
-	7.1 Click the "Connections" menu option
-	7.2  Click on "Create connection" button and add the following details:
-		-> Name: redshift-connection
+	7.1 Create an IAM Role to connect to Redshift
+		-> Role Name: 	GlueRedshiftRole
+		-> Service:		Glue
+		-> Policies:	AWSGlueServiceRole, AmazonRedshiftFullAccess, AmazonS3FullAccess			
+	7.2  Click on Connections in Glue. Click on "Create connection" button and add the following details:		
 		-> Connection type : JDBC
+			-> Next
 		-> JDBC URL: <jdbc url - step 2>
 		-> Database name: dev
 		-> Username: demoadmin
 		-> Password: Demoadmin123
+		-> Expand "Network options":
+			-> Select the VPC (this VPC should be the same as where Redshift cluster is created)
+			-> Select a subnet (any subnet is fine. Just select the first one from the list)
+			-> Select a Security Group (this must be same as the one used for Redshift cluster)
+			-> Next
+		-> Name: redshift-jdbc-connection
+	7.3 Check security group access:
+		-> Make sure the security group (EC2 -> Network & Security) allows inbound connections to Redshift		
+	7.4 Setup an S3 Gateway endpoint
+		-> Open VPC Console
+		-> Click on PrivateLink & Lattice -> Endpoints
+		-> Click on "Create Endpoint"
+			-> Name: s3 gateway endpoint
+			-> Type: AWS Services
+			-> Service Name: com.amazonaws.us-east-1.s3
+			   Type: Gateway
+	7.5 Test your Connection
+		-> Select the connection (redshift-jdbc-connection) and 
+		-> From under Actions select "Test Connection"
+			->  IAM Role: GlueRedshiftRole
+		-> Make sure your connection is working fine. 
 		
  8. Create another Crawler to crawl Redshift table.
 	=> Follow the same steps as mentioned in 5 & 6 with the following changes:
@@ -109,12 +133,12 @@
 			Data source: JDBC
 			Connection: redshift-connection  (Created in step 7)
 			Include path: dev/demo1/users  (<database>/<schema>/<table>)
-			IAM Role: AWSGlueServiceRole-CSVRedshift (same as previous step)
+			IAM Role: GlueRedshiftRole (same as previous step)
 			
  9. Create a Glue Job and run it	
 	9.1 Open Glue Console and select 'Jobs' option
 	9.2 Jobs
-		Create job: Visual with a source and target
+		Create job: Visual ETL
 		Source: Amazon S3
 		Target: Amazon Redshift
 		-> Create
@@ -122,7 +146,7 @@
 		9.3.1 Click on the 'S3 bucket' (source) on the graph & set the following:
 			-> S3 source type: Data Catalog table
 			-> Database: s3-redshift-db
-			-> Table: iquiz_demo1
+			-> Table: s3_users
 		9.3.2 Click on the 'Redshift Cluster' (target) on the graph & set the following:
 			-> Database: s3-redshift-db
 			-> Table: dev_demo1_users

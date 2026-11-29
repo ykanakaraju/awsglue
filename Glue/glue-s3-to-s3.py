@@ -21,7 +21,7 @@ glue_context = GlueContext(spark_context)
 session = glue_context.spark_session
 
 #Parameters
-glue_db = "movies-db"
+glue_db = "movies_db"
 glue_tbl = "movies_read"
 s3_write_path = "s3://iquiz.glue/movies-s3-to-s3/write/"
 

@@ -23,7 +23,7 @@
 
  2. Click on 'Add workflow' button
 		Workflow name: Flights CSV to Parquet Workflow
-		-> Add Workflow
+		-> Create Workflow
 	
  3. Define the workflow pipeline
 	3.1 Select the workflow and click on 'Add trigger' button
@@ -35,7 +35,7 @@
 		
 	    3.2.2 Select the trigger from the graph and select 'Edit' option from 'Actions' dropdown
 		      Trigger type: 'On demand'
-		      -> Save
+		      -> Add
 		
 	3.3 Add a Crawler to this trigger	
 		3.3.1 Select the trigger from the graph 
@@ -102,7 +102,7 @@
 	
 	
 -----------------------------------------------------------------
-Policy JSON for S3 accees on a bucket
+Policy JSON for S3 access on a bucket
 ** Make sure you replace the bucket name with your bucket **
 -----------------------------------------------------------------		
 {

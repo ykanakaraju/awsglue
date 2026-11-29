@@ -21,10 +21,9 @@
 		Name: CTSGlueRole
 		Policies: 
 			AmazonS3FullAccess
+			AWSGlueServiceRole
 			CloudWatchFullAccess
 	 		AmazonDynamoDBFullAccess
-	 		AWSGlueServiceRole
-	 		AmazonRedshiftFullAccess
 
 	 2. Make sure that you have a DynamoDB table with data.  (table used here : users)
 

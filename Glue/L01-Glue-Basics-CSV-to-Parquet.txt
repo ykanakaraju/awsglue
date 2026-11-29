@@ -16,7 +16,7 @@
 
 
  Part 1: Create a Glue Database & a Crawler
----------------------------------------------
+ ------------------------------------------
 
    1. Open the AWS Glue Console
 
@@ -45,7 +45,7 @@
 		-> Next
 
 	3.4 Configure security settings : Create an IAM role
-		IAM Role: AWSGlueServiceRole-Flight
+		IAM Role: AWSGlueServiceRole-Flights
 		-> Next
 
 	3.5 Set output and scheduling
@@ -101,18 +101,11 @@
    ----------------------------------------------------------------------------
 
    8. Create an S3 bucket to store the parquet files created by the job (from CSV files in S3). 
-	8.1 Bucket Name: cts-flights 
+	8.1 Bucket Name: cts-flights
             Folder: parquet
 	
    9. Create a Policy for Glue to have full access on the above S3 bucket.
-	9.1 Open 'IAM Management Console' and click on 'Roles'
-
-	9.2 Click on 'Create Role' button
-		Trusted entity type: AWS service
-		Use case: Glue
-		-> Next
-
-	9.3 Click on 'Create Policy' button
+	9.1 Go to IAM service and click on 'Create Policy' button
 		Click on JSON tab and enter the JSON code
 		     *** Refer to the JSON  code towards the end of this doc ***
 		     ** Make sure you replace the bucket name with your bucket in the JSON script **
@@ -123,7 +116,7 @@
 		
    10. Create a Role for Glue Job with the above policy	
 	10.1 Select 'Role' menu option and click on 'Create Role' button.
-		Trusted entity type: AWS service
+		Trusted entity type: AWS service - Glue
 		-> Next
 
 	10.2 Add Permissions - add the following policies
@@ -138,7 +131,7 @@
 	10.4 Click on 'Create role' button.
 		
    11. Create a 'Glue Job' to convert csv to parquet	
-	11.1 Open Glue Console and select 'ETL Jobs' option
+	11.1 Open Glue Console and select 'ETL Jobs' -> 'Visual ETL' option
 
 	11.2 Jobs
 		Create job: Visual with a source and target
@@ -183,8 +176,7 @@
 	Include path : s3://cts-flights/parquet/
 	
 	Choose an IAM role: 		
-		Existing IAM role: AWSGlueSeviceRole-Flights
-		Click on 'Update chosen IAM role' option
+		Existing IAM role: CTSFlightsGlueRole
 		-> Next
 			
 	Set output and scheduling

@@ -3,6 +3,7 @@
  ========================================================
 
    1. Load the required data to S3
+   
 	1.1 Create the following S3 directory structure  (with your own bucket names, ofcourse)
 		s3://iquiz.glue/movie_ratings/movies/             
 		s3://iquiz.glue/movie_ratings/ratings/
@@ -25,13 +26,12 @@
 
 	  -> After this step you should have 'movies' and ratings' tables created in Glue catalog
 
-   5. Validate the data of 'movies' and 'ratings' using Athena. 
-	
+   5. Validate the data of 'movies' and 'ratings' using Athena. 	
 
    6. Create the Glue job
 
 	Create job
-		Type: Spark script editor
+		Type: Script editor
 		Options: 
 			Upload and edit an existing script
 			-> Browse and select the provide script file (moviesratings-join.py)

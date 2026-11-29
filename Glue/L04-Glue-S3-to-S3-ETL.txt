@@ -17,7 +17,7 @@
 
    3. Connect to AWS Glue service and create a Glue crawler:
 	3.1  In the left panel of the Glue management console click Crawlers.
-	3.2  Click the blue Add crawler button.
+	3.2  Click the Add crawler button.
 	3.3  Give the crawler a name such as glue-s3-s3-crawler.
 	3.4  In Add a data store menu choose S3 and select the bucket you created. 
 		-> Drill down to select the folder : s3://iquiz.glue/movies-s3-to-s3/read
