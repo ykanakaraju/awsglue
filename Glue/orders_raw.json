@@ -1,0 +1,1717 @@
+{
+    "order_id": "ORD-1001",
+    "status": "COMPLETED",
+    "total_amount": 1250.50,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-01",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-B2",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1002",
+    "status": "COMPLETED",
+    "total_amount": "890.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-02",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 5
+        }
+    ]
+}
+{
+    "order_id": "ORD-1003",
+    "status": "CANCELLED",
+    "total_amount": 450.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-03",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1004",
+    "status": "COMPLETED",
+    "total_amount": "ERR_NAN",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-04",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1005",
+    "status": "COMPLETED",
+    "total_amount": 2150.75,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-05",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        },
+        {
+            "sku": "SKU-F6",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1006",
+    "status": "PENDING",
+    "total_amount": "320.40",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-06",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1007",
+    "status": "COMPLETED",
+    "total_amount": 780.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-07",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 1
+        },
+        {
+            "sku": "SKU-D4",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1008",
+    "status": "COMPLETED",
+    "total_amount": "1499.99",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-08",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1009",
+    "status": "CANCELLED",
+    "total_amount": "N/A",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-09",
+        "tier": "BRONZE"
+    },
+    "line_items": []
+}
+{
+    "order_id": "ORD-1010",
+    "status": "COMPLETED",
+    "total_amount": 540.25,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-10",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 4
+        }
+    ]
+}
+{
+    "order_id": "ORD-1011",
+    "status": "COMPLETED",
+    "total_amount": 1820.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-11",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 3
+        },
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1012",
+    "status": "COMPLETED",
+    "total_amount": "615.80",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-12",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1013",
+    "status": "PENDING",
+    "total_amount": 990.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-13",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1014",
+    "status": "COMPLETED",
+    "total_amount": 3100.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-14",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1015",
+    "status": "COMPLETED",
+    "total_amount": "INVALID",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-15",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1016",
+    "status": "COMPLETED",
+    "total_amount": 430.50,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-16",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1017",
+    "status": "CANCELLED",
+    "total_amount": 1120.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-17",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 4
+        }
+    ]
+}
+{
+    "order_id": "ORD-1018",
+    "status": "COMPLETED",
+    "total_amount": "2450.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-18",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-D4",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1019",
+    "status": "COMPLETED",
+    "total_amount": 675.25,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-19",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1020",
+    "status": "COMPLETED",
+    "total_amount": 1340.90,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-20",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-B2",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1021",
+    "status": "COMPLETED",
+    "total_amount": "295.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-01",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1022",
+    "status": "PENDING",
+    "total_amount": 1580.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-02",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1023",
+    "status": "COMPLETED",
+    "total_amount": 845.60,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-03",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1024",
+    "status": "COMPLETED",
+    "total_amount": "1920.50",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-04",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1025",
+    "status": "CANCELLED",
+    "total_amount": 390.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-05",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1026",
+    "status": "COMPLETED",
+    "total_amount": "ERR_NAN",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-06",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1027",
+    "status": "COMPLETED",
+    "total_amount": 1105.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-07",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        },
+        {
+            "sku": "SKU-F6",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1028",
+    "status": "COMPLETED",
+    "total_amount": "730.25",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-08",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 4
+        }
+    ]
+}
+{
+    "order_id": "ORD-1029",
+    "status": "COMPLETED",
+    "total_amount": 2890.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-09",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-B2",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1030",
+    "status": "PENDING",
+    "total_amount": "410.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-10",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1031",
+    "status": "COMPLETED",
+    "total_amount": 960.40,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-11",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1032",
+    "status": "COMPLETED",
+    "total_amount": "1640.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-12",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 1
+        },
+        {
+            "sku": "SKU-D4",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1033",
+    "status": "CANCELLED",
+    "total_amount": 520.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-13",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1034",
+    "status": "COMPLETED",
+    "total_amount": 1410.80,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-14",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 5
+        }
+    ]
+}
+{
+    "order_id": "ORD-1035",
+    "status": "COMPLETED",
+    "total_amount": "680.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-15",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1036",
+    "status": "COMPLETED",
+    "total_amount": 350.75,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-16",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1037",
+    "status": "COMPLETED",
+    "total_amount": "N/A",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-17",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1038",
+    "status": "COMPLETED",
+    "total_amount": 2275.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-18",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 3
+        },
+        {
+            "sku": "SKU-C3",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1039",
+    "status": "PENDING",
+    "total_amount": "815.50",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-19",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1040",
+    "status": "COMPLETED",
+    "total_amount": 1090.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-20",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-F6",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1041",
+    "status": "COMPLETED",
+    "total_amount": "495.20",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-01",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1042",
+    "status": "CANCELLED",
+    "total_amount": 1730.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-02",
+        "tier": "SILVER"
+    },
+    "line_items": []
+}
+{
+    "order_id": "ORD-1043",
+    "status": "COMPLETED",
+    "total_amount": 920.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-03",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1044",
+    "status": "COMPLETED",
+    "total_amount": "2610.90",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-04",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-A1",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1045",
+    "status": "COMPLETED",
+    "total_amount": 605.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-05",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1046",
+    "status": "PENDING",
+    "total_amount": "1180.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-06",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 4
+        }
+    ]
+}
+{
+    "order_id": "ORD-1047",
+    "status": "COMPLETED",
+    "total_amount": 1525.40,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-07",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 1
+        },
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1048",
+    "status": "COMPLETED",
+    "total_amount": "INVALID",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-08",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1049",
+    "status": "COMPLETED",
+    "total_amount": 870.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-09",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1050",
+    "status": "COMPLETED",
+    "total_amount": "3420.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-10",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 3
+        },
+        {
+            "sku": "SKU-F6",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1051",
+    "status": "CANCELLED",
+    "total_amount": 280.50,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-11",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1052",
+    "status": "COMPLETED",
+    "total_amount": 1390.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-12",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1053",
+    "status": "COMPLETED",
+    "total_amount": "755.60",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-13",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1054",
+    "status": "PENDING",
+    "total_amount": 1980.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-14",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        },
+        {
+            "sku": "SKU-B2",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1055",
+    "status": "COMPLETED",
+    "total_amount": 465.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-15",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1056",
+    "status": "COMPLETED",
+    "total_amount": "1210.25",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-16",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-D4",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1057",
+    "status": "COMPLETED",
+    "total_amount": 940.80,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-17",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 4
+        }
+    ]
+}
+{
+    "order_id": "ORD-1058",
+    "status": "COMPLETED",
+    "total_amount": "2050.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-18",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1059",
+    "status": "CANCELLED",
+    "total_amount": "ERR_NAN",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-19",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1060",
+    "status": "COMPLETED",
+    "total_amount": 1675.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-20",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 3
+        },
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1061",
+    "status": "COMPLETED",
+    "total_amount": "580.90",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-01",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1062",
+    "status": "PENDING",
+    "total_amount": 830.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-02",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1063",
+    "status": "COMPLETED",
+    "total_amount": 2740.50,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-03",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 3
+        },
+        {
+            "sku": "SKU-F6",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1064",
+    "status": "COMPLETED",
+    "total_amount": "1045.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-04",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1065",
+    "status": "COMPLETED",
+    "total_amount": 395.25,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-05",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1066",
+    "status": "CANCELLED",
+    "total_amount": 1460.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-06",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 4
+        }
+    ]
+}
+{
+    "order_id": "ORD-1067",
+    "status": "COMPLETED",
+    "total_amount": "1890.75",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-07",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1068",
+    "status": "COMPLETED",
+    "total_amount": 710.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-08",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1069",
+    "status": "COMPLETED",
+    "total_amount": "N/A",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-09",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1070",
+    "status": "PENDING",
+    "total_amount": 1290.40,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-10",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1071",
+    "status": "COMPLETED",
+    "total_amount": "950.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-11",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 1
+        },
+        {
+            "sku": "SKU-B2",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1072",
+    "status": "COMPLETED",
+    "total_amount": 2360.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-12",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1073",
+    "status": "COMPLETED",
+    "total_amount": "640.50",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-13",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1074",
+    "status": "CANCELLED",
+    "total_amount": 880.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-14",
+        "tier": "PLATINUM"
+    },
+    "line_items": []
+}
+{
+    "order_id": "ORD-1075",
+    "status": "COMPLETED",
+    "total_amount": 1510.20,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-15",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1076",
+    "status": "COMPLETED",
+    "total_amount": "1135.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-16",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1077",
+    "status": "PENDING",
+    "total_amount": 505.80,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-17",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1078",
+    "status": "COMPLETED",
+    "total_amount": 2990.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-18",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 3
+        },
+        {
+            "sku": "SKU-D4",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1079",
+    "status": "COMPLETED",
+    "total_amount": "825.40",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-19",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1080",
+    "status": "COMPLETED",
+    "total_amount": 1760.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-20",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 4
+        }
+    ]
+}
+{
+    "order_id": "ORD-1081",
+    "status": "COMPLETED",
+    "total_amount": "INVALID",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-01",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1082",
+    "status": "CANCELLED",
+    "total_amount": 415.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-02",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1083",
+    "status": "COMPLETED",
+    "total_amount": 1320.60,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-03",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 1
+        },
+        {
+            "sku": "SKU-F6",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1084",
+    "status": "COMPLETED",
+    "total_amount": "2480.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-04",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1085",
+    "status": "PENDING",
+    "total_amount": 690.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-05",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1086",
+    "status": "COMPLETED",
+    "total_amount": "975.25",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-06",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1087",
+    "status": "COMPLETED",
+    "total_amount": 1440.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-07",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1088",
+    "status": "COMPLETED",
+    "total_amount": "530.90",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-08",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1089",
+    "status": "CANCELLED",
+    "total_amount": 1850.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-09",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 3
+        }
+    ]
+}
+{
+    "order_id": "ORD-1090",
+    "status": "COMPLETED",
+    "total_amount": 3250.75,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-10",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 4
+        },
+        {
+            "sku": "SKU-C3",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1091",
+    "status": "COMPLETED",
+    "total_amount": "795.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-11",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1092",
+    "status": "PENDING",
+    "total_amount": 1150.50,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-12",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1093",
+    "status": "COMPLETED",
+    "total_amount": "1620.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-13",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-D4",
+            "qty": 2
+        },
+        {
+            "sku": "SKU-A1",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1094",
+    "status": "COMPLETED",
+    "total_amount": 485.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-14",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1095",
+    "status": "COMPLETED",
+    "total_amount": "ERR_NAN",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-15",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1096",
+    "status": "COMPLETED",
+    "total_amount": 2190.40,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-16",
+        "tier": "BRONZE"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-B2",
+            "qty": 3
+        },
+        {
+            "sku": "SKU-D4",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1097",
+    "status": "CANCELLED",
+    "total_amount": "630.00",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-17",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
+{
+    "order_id": "ORD-1098",
+    "status": "COMPLETED",
+    "total_amount": 1080.25,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-18",
+        "tier": "PLATINUM"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-A1",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1099",
+    "status": "COMPLETED",
+    "total_amount": "1475.80",
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-19",
+        "tier": "SILVER"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-F6",
+            "qty": 1
+        },
+        {
+            "sku": "SKU-B2",
+            "qty": 2
+        }
+    ]
+}
+{
+    "order_id": "ORD-1100",
+    "status": "COMPLETED",
+    "total_amount": 2650.00,
+    "legacy_tracking_code": null,
+    "customer": {
+        "id": "C-20",
+        "tier": "GOLD"
+    },
+    "line_items": [
+        {
+            "sku": "SKU-C3",
+            "qty": 3
+        },
+        {
+            "sku": "SKU-E5",
+            "qty": 1
+        }
+    ]
+}
