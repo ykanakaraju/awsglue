@@ -15,8 +15,8 @@
 			CloudWatchFullAccess
 	 		AmazonDynamoDBFullAccess
 
-	2. Make sure that you have a blank DynamoDB table with data.  (table used here : users)
-			Table name: users
+	2. Make sure that you have a blank DynamoDB table with data.  (table used here : users2)
+			Table name: users2
 			Partition Key: id (String)
 
 	3. Setup an S3 bucket and a folder in it to upoad your data files:
@@ -47,7 +47,7 @@
 			-> Select S3
 			-> Data source properties:
 				S3 source type: S3 location
-				S3 URL: s3://iquiz.glue/s3ddb/users/
+				S3 URL: s3://iquiz.glue/s3ddb/users2/
 				Data format: CSV
 				First line of source file contains column headers: Check
 				Levae others as defaults
