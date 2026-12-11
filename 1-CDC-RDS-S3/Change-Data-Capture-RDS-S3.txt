@@ -1,5 +1,6 @@
-CDC :  RDS (MySQL) to S3
-------------------------
+
+ CDC :  RDS (MySQL) to S3
+ ------------------------
 
   1. Go to RDS service
 
@@ -8,7 +9,7 @@ CDC :  RDS (MySQL) to S3
 	2.1 Go to RDS service
 	2.2 Select 'Parameter groups' left-menu option.
 	2.3 Click on 'Create a new parameter group'
-		-> Parameter group family: mysql8.0
+		-> Parameter group family: mysql8.4
 		-> Group name: rds-mysql-pg
 		-> Description: Param group CDC Pipeline
 		-> Click on 'Create' button to create the parameter group
@@ -25,17 +26,17 @@ CDC :  RDS (MySQL) to S3
 	
 	3.2 Create a Database with the following options:
 	
-		Choose a database creation method : Standard create
+		Create Database -> Full Configuration
 		Engine options: MySQL  (this is our source endpoint)
 		Edition: MySQL Community
-		Version: MySQL 8.0.23
+		Version: MySQL 8.4.11
 		Templates: Free-tier
 		DB Instance Identifier: cdc-mysql-db-1
 		Credential Settings:
 			Master username : admin
 			Master password : Password123!
 		DB instance class
-			Burstable classes : db.t2.micro
+			Burstable classes : db.t3.micro
 		Storage: leave the defaults
 		Storage autoscaling: Uncheck the option for autoscaling
 		Connectivity		
@@ -81,15 +82,15 @@ CDC :  RDS (MySQL) to S3
 
 	5.1 Open the Database Migration Service console
 	
-	5.2	Click on 'Replication instances' option from the left menu
+	5.2	Click on 'Migrate or replicate' -> 'Provisioned instances' option from the left menu
 		Click on 'Create replication instance' button
 
 	5.3 Create Replication Instance with the following options:
 	
 		Name: cdc-rds-s3-pyspark (Name must be unique in your region)
-		Instance class: dms.t3.micro  
+		Instance class: dms.t3.small  
 		High Availability: Single-AZ
-		Storage: 5 GiB
+		Allocated storage (GiB): 5 GiB
 		VPC: select the default vpc from the dropdown.		
 
 		Click on 'Create' button
@@ -116,6 +117,8 @@ CDC :  RDS (MySQL) to S3
 				Select 'Provide access information manually'
 				Check the details
 				Enter the password: Password123!  (master password in step 3)
+				
+			Secure Socket Layer (SSL) mode: none
 				
 		Wait until your repication-instance status becomes 'Available'
 
@@ -151,7 +154,7 @@ CDC :  RDS (MySQL) to S3
 			Bucket Name: cdc-pyspark-full-load (Specify the bucket created in step 4)
 			IAM role for S3 bucket:
 				Use an existing IAM role
-				Select the rolde created in Step 7.
+				Select the role created in Step 7.
 			Bucket Folder: leave blank  (you may specify one but we can use the bucket itself as well) 
 			
 	8.3	Test endpoint connection
@@ -211,17 +214,18 @@ CDC :  RDS (MySQL) to S3
   11. Create a 'database migration task' for CDC full load.
 
 	11.1 Open the DMS service from management console.
-		 Click on 'Database migration tasks' from the left side menu.
-		 Click on "Create task" button
+		 Click on 'Migrate or replicate' from the left side menu.
+		 Click on 'Tasks' and then 'Create task' button
 		
-	11.2 Create 'Database migration task' with the following details:
+	11.2 Create a 'Task' with the following details:
 
-		Task identifier: cdc-pyspark
-		Replication instance : select the DMS instance created in step 5 
+		Task identifier: cdc-mysql-to-s3		
 		Source database endpoint : select the source endpoint created in step 6
 		Target database endpoint : select the target endpoint created in step 8
+		Task mode: Provisioned
+		Provisioned instance: Select the instance created in step 5
 		Migration type : select 'Migrate and replicate'
-		Task settings :  Keep all defaults except for 'Maximum number of tables to load in parallel'
+		Settings :  Keep all defaults except for 'Maximum number of tables to load in parallel'
 			Advanced task settings 
 			  -> Full load tuning settings:
 				-> Maximum number of tables to load in parallel : 1	
@@ -269,9 +273,9 @@ CDC :  RDS (MySQL) to S3
 	14.2 Create the function with the following details:
 			Select "Author from scratch' option
 			Function name: cdc-rds-s3-glue-pyspark
-			Runtime: Python 3.9
+			Runtime: Python 3.9			
 			Change default execution role: Use an existing role
-				Choose the role create in the the previous step (ex: CTSLambdaDemoRole)
+				Custom settings => Custom execution role => CTSLambdaDemoRole
 			Click on 'Create function' button. 
 
 	14.3 Add a Trigger to your lambda		
